@@ -1,0 +1,78 @@
+name: myapp
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev using `flutter pub publish`.
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.0.4  # Latest version
+  carousel_slider: ^5.1.1 # Or the latest version
+  firebase_core: ^4.0.0        # Required to initialize Firebase
+  firebase_auth: ^6.0.0        # Already present in your code, but ensure it's the latest
+  google_sign_in: ^6.0.0
+  flutter_localization: ^0.3.3
+  fluttertoast: ^8.2.2
+  provider: ^6.1.1
+  flutter_secure_storage: ^9.2.4
+  file_picker: ^10.2.0
+  firebase_storage: ^13.0.0
+  shared_preferences: ^2.0.6
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.0.11
+  qr_flutter: ^4.1.0
+  connectivity_plus: ^5.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  hive_generator: ^1.1.3
+  build_runner: ^2.3.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/bricks.png
+    - assets/images/rough-piece.png
+    - assets/images/soil.png
+    - assets/images/steel.png
+    - assets/images/stones.png
+    - assets/images/google.png
+    - assets/images/site-prepration.png
+    - assets/images/prof_prompt.png
+    - assets/images/approval_complaince.png
+    - assets/images/expert_team.png
+    - assets/images/Topo-sketch.jpg
+    - assets/images/Soil-test.jpg
+    - assets/images/cleaning-soil.jpg
+    - assets/images/architect-drawing.jpg
+    - assets/images/soil-Filling.jpg
+    - assets/images/hill-soil.png
+    - assets/images/crusher-soil.png
+    - assets/images/dust-powder.png
+    - assets/images/m-sand.png
+    - assets/images/m-sand2.png
+    - assets/images/acc-block.png
+    - assets/images/Solid-Block.png
+    - assets/images/Hallow-Block.png
+    - assets/images/red-bricks.png
+    - assets/images/iron-rod.png
+    - assets/images/iron-rod2.png
+    - assets/images/iron-rod3.png
+    - assets/images/jalli-1.png
+    - assets/images/jalli-2.png
+    - assets/images/cemen2.png
+    - assets/images/Logo.png
+    - assets/images/bhim.png
+    - assets/images/kg-logo.png
+
+

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "850232498087",
+    "project_id": "kalsun-infra-efa1a",
+    "storage_bucket": "kalsun-infra-efa1a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:850232498087:android:4d713a1a2106c511188882",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3xHviKtOVdqibAzspHm4qABSTgx1Xn3w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
